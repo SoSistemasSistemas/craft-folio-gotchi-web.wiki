@@ -25,7 +25,7 @@
     - Estados: dormindo, com fome, doente
     - Ações: dormir, acordar, fome, comer, adoecer, mediar, etc...
   - Iteração do personagem com o cenário
-    -Imaginamos o mundo em um plano 3D. Nesse sentido existem 3 níveis: Plaquinha, Avatar, Outdoor. A sobreposicão dos componentes deve seguir essa hierarquia.
+    - Imaginamos o mundo em um plano 3D. Nesse sentido existem 3 níveis: Plaquinha, Avatar, Outdoor. A sobreposicão dos componentes deve seguir essa hierarquia.
 - Extras gerais
   - Speech Recognition API
 
